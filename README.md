@@ -12,7 +12,7 @@
 
 # About Me
 
-- Working: [Loadshift - Optimize Factory Energy Operations](https://github.com/Adam-Al-Rahman/loadshift)
+- Working: [Forge - A local Rust coding agent harness powered by llama.cpp](https://github.com/Adam-Al-Rahman/forge)
 
 - Learning: Mixed-Integer Linear Programming
 
