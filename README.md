@@ -14,7 +14,7 @@
 
 - Working: [Forge - A local Rust coding agent harness powered by llama.cpp](https://github.com/Adam-Al-Rahman/forge)
 
-- Learning: Mixed-Integer Linear Programming
+- Learning: Harness Engineering
 
 - Ask me about **Artificial Intelligence, Computer Network, Rust, Python**
 
